@@ -100,7 +100,7 @@ Banking-System-CPP/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Banking-System-CPP.git
+   git clone https://github.com/w0mmd/Banking-System-CPP.git
    cd Banking-System-CPP
    ```
 
